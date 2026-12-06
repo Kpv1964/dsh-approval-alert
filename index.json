@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Kpv's DSH plugins",
+    "zh": "Kpv 的 DSH 插件"
+  },
+  "description": {
+    "en": "Plugins by Kpv for DeepSeek Harness.",
+    "zh": "Kpv 为 DeepSeek Harness 开发的插件。"
+  },
+  "metadata": {
+    "categories": {
+      "notify": {
+        "title": {
+          "en": "Notifications & Integrations",
+          "zh": "通知与集成"
+        }
+      }
+    },
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "@kpv1964/dsh-approval-alert",
+      "title": "kpv1964/dsh-approval-alert",
+      "description": {
+        "en": "Global popup when you are in another session, plus a sound (Windows) so you notice when any session waits for an approval or asks a question — even when the window is minimized.",
+        "zh": "在其它会话时弹出全局提示，并用声音（Windows）提醒你任何等待批准或提问的会话——窗口最小化时也能听见。"
+      },
+      "homepage": "https://www.npmjs.com/package/@kpv1964/dsh-approval-alert",
+      "metadata": {
+        "category": "notify",
+        "keywords": [],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796320108,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.0 <0.3.0"
+          }
+        }
+      ]
+    }
+  ]
+}
