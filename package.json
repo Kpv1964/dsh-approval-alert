@@ -1,10 +1,19 @@
 {
   "name": "@kpv1964/dsh-approval-alert",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "Global popup (when you are in another session) plus a sound, so you notice when any session waits for an approval or asks a question — even when the window is minimized.",
   "license": "MIT",
   "author": "Kpv",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kpv1964/dsh-approval-alert.git"
+  },
+  "homepage": "https://github.com/Kpv1964/dsh-approval-alert#readme",
+  "bugs": {
+    "url": "https://github.com/Kpv1964/dsh-approval-alert/issues"
+  },
+  "keywords": ["deepseek-harness", "dsh", "notifications", "approval", "sound"],
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",

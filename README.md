@@ -30,3 +30,8 @@ Global alerts for DeepSeek Harness when a session waits for an approval or asks 
 
 - DeepSeek Harness `>=0.2.0-rc.0 <0.3.0`
 - The sound notification uses Windows PowerShell (`powershell.exe`), so it is Windows-only.
+
+## Source
+
+- Repository: https://github.com/Kpv1964/dsh-approval-alert
+- npm: https://www.npmjs.com/package/@kpv1964/dsh-approval-alert
