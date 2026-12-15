@@ -15,6 +15,12 @@
           "en": "Notifications & Integrations",
           "zh": "通知与集成"
         }
+      },
+      "usage": {
+        "title": {
+          "en": "Usage & Billing",
+          "zh": "用量与计费"
+        }
       }
     },
     "labels": {},
@@ -25,10 +31,10 @@
       "name": "@kpv1964/dsh-approval-alert",
       "title": "kpv1964/dsh-approval-alert",
       "description": {
-        "en": "Global popup when you are in another session, plus a sound (Windows) so you notice when any session waits for an approval or asks a question — even when the window is minimized.",
-        "zh": "在其它会话时弹出全局提示，并用声音（Windows）提醒你任何等待批准或提问的会话——窗口最小化时也能听见。"
+        "en": "Global popup when you are in another session, plus sounds (Windows) for approvals, questions and a session finishing with a result — even when the window is minimized.",
+        "zh": "在其它会话时弹出全局提示，并用声音（Windows）提醒你任何等待批准或提问的会话，以及会话完成并给出结果时——窗口最小化时也能听见。"
       },
-      "homepage": "https://www.npmjs.com/package/@kpv1964/dsh-approval-alert",
+      "homepage": "https://github.com/Kpv1964/dsh-approval-alert",
       "metadata": {
         "category": "notify",
         "keywords": [],
@@ -37,8 +43,35 @@
       },
       "versions": [
         {
-          "version": "1.0.0",
-          "publishTimestamp": 1796320108,
+          "version": "1.1.0",
+          "publishTimestamp": 1797356091,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-0 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@kpv1964/dsh-offpeak-coin",
+      "title": "kpv1964/dsh-offpeak-coin",
+      "description": {
+        "en": "Composer indicator of DeepSeek's peak/off-peak tariff hours: one green coin means off-peak, two orange coins mean peak. Configurable windows and timezone, with a one-click sync from the DeepSeek pricing page.",
+        "zh": "在输入框旁显示 DeepSeek 的峰谷计价：一枚绿色硬币表示低谷价，两枚橙色硬币表示高峰价。可自定义时段与时区，并支持从 DeepSeek 定价页一键同步。"
+      },
+      "homepage": "https://github.com/Kpv1964/dsh-offpeak-coin",
+      "metadata": {
+        "category": "usage",
+        "keywords": [],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.1",
+          "publishTimestamp": 1796551568,
           "source": {
             "type": "npm"
           },
