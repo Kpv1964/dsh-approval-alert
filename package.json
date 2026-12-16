@@ -1,6 +1,6 @@
 {
   "name": "@kpv1964/dsh-approval-alert",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "type": "module",
   "description": "Global popup (when you are in another session) plus a sound for approvals and questions, and a distinct sound when a session finishes with a result — even when the window is minimized.",
   "license": "MIT",
@@ -21,7 +21,7 @@
     "./icon": "./icon.svg"
   },
   "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "icon.svg", "README.md"],
-  "engines": { "dsh": ">=0.2.2-0 <0.3.0-0" },
+  "engines": { "dsh": ">=0.2.2-0 <0.3.0-0 || >=0.3.0-rc.3 <0.4.0-0" },
   "dsh": {
     "bundle": { "patch": "./cordis.patch.yml" },
     "client": {

@@ -32,7 +32,7 @@ Global alerts for DeepSeek Harness when a session waits for an approval or asks 
 
 ## Requirements
 
-- DeepSeek Harness `>=0.2.2-0 <0.3.0-0`
+- DeepSeek Harness `>=0.2.2-0 <0.3.0-0 || >=0.3.0-rc.3 <0.4.0-0`
 - The sound notification uses Windows PowerShell (`powershell.exe`), so it is Windows-only.
 
 ## Source
